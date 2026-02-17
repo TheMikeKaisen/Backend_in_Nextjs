@@ -1,7 +1,8 @@
 
 // GET() handler function
 
-import { NextRequest } from "next/server";
+// NextRequest and NextResponse are types.
+import type { NextRequest } from "next/server";
 import { comments } from "./data";
 
 export async function GET(request: NextRequest) {
